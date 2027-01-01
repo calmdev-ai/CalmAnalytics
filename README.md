@@ -1,6 +1,15 @@
-# CalmAnalytics
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/name-dark.svg">
+    <img src="images/name-light.svg" alt="CalmAnalytics" width="360">
+  </picture>
+</p>
 
 See who uses your apps and who comes back. CalmAnalytics reads your existing data to compare groups, such as teachers and students, over the same period.
+
+<p align="center">
+  <img src="images/screenshot.webp" alt="Active, new and returning teachers and students compared side by side" width="650">
+</p>
 
 [Browse issues](https://github.com/calmdev-ai/CalmAnalytics/issues) · [Report a bug](https://github.com/calmdev-ai/CalmAnalytics/issues/new?body=App%20version%20and%20operating%20system%0A%0ASteps%20to%20reproduce%0A%0AExpected%20result%0A%0AActual%20result%0A) · [Suggest a feature](https://github.com/calmdev-ai/CalmAnalytics/issues/new?body=What%20I%20want%20to%20do%0A%0AWhat%20gets%20in%20the%20way%0A%0ASuggested%20improvement%0A)
 
